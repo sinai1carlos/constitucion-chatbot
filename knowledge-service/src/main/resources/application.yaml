@@ -1,0 +1,26 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: knowledge-service
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/constitucion
+    username: postgres
+    password: 123456
+    pool:
+      initial-size: 5
+      max-size: 10
+  sql:
+    init:
+      mode: never
+
+logging:
+  level:
+    com.microservices: DEBUG
+    org.springframework.r2dbc: DEBUG
+    org.springframework.security: DEBUG
+  file:
+    path: logs
+#jwt:
+#  secret: ${JWT_SECRET_KEY:my-secret-key-123456789012345678901234567890}
