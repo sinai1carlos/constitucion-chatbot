@@ -1,0 +1,48 @@
+version: "3.1"
+
+intents:
+  - saludar
+  - despedir
+  - buscar_articulo
+  - buscar_por_contenido
+  - buscar_por_capitulo
+  - afirmar
+  - negar
+
+entities:
+  - articulo
+  - termino
+  - capitulo
+
+slots:
+  articulo:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: articulo
+  termino:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: termino
+  capitulo:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: capitulo
+
+responses:
+  utter_saludar:
+    - text: "¡Hola! Soy tu asistente de la Constitución Peruana. ¿En qué puedo ayudarte?"
+  
+  utter_despedir:
+    - text: "¡Hasta luego! Que tengas un buen día."
+
+actions:
+  - action_buscar_articulo
+  - action_buscar_por_contenido
+  - action_buscar_por_capitulo
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

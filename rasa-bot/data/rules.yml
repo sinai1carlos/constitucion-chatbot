@@ -1,0 +1,40 @@
+# version: "3.1"
+
+# rules:
+
+# - rule: Say goodbye anytime the user says goodbye
+#   steps:
+#   - intent: goodbye
+#   - action: utter_goodbye
+
+# - rule: Say 'I am a bot' anytime the user challenges
+#   steps:
+#   - intent: bot_challenge
+#   - action: utter_iamabot
+version: "3.1"
+
+rules:
+- rule: Saludo
+  steps:
+  - intent: saludar
+  - action: utter_saludar
+
+- rule: Despedida
+  steps:
+  - intent: despedir
+  - action: utter_despedir
+
+- rule: Consultar Artículo
+  steps:
+  - intent: consultar_articulo
+  - action: action_buscar_articulo
+
+- rule: Buscar por Contenido
+  steps:
+  - intent: buscar_constitucion
+  - action: action_buscar_por_contenido
+
+- rule: Consultar Capítulo
+  steps:
+  - intent: consultar_capitulo
+  - action: action_buscar_por_capitulo

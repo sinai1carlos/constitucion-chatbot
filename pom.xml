@@ -22,7 +22,7 @@
 
     <modules>
         <module>knowledge-service</module>
-<!--        <module>financial-product-service</module>-->
+        <module>chat-service</module>
 <!--        <module>bff-service</module>-->
     </modules>
 
