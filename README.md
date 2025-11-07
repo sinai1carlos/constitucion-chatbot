@@ -4,15 +4,11 @@ Chatbot inteligente especializado en la Constitución Política del Perú que pe
 
 ## Tabla de Contenidos
 - [Arquitectura](#arquitectura)
+- [Servicios](#arquitectura)
 - [Tecnologías](#tecnologías)
 - [Requisitos Previos](#requisitos-previos)
-- [Instalación y Ejecución](#instalación-y-ejecución)
 - [Estructura del Proyecto](#estructura-del-proyecto)
 - [API Endpoints](#api-endpoints)
-- [Variables de Entorno](#variables-de-entorno)
-- [Testing](#testing)
-- [Documentación Swagger](#Documentación-Swagger)
-- [Troubleshooting](#troubleshooting)
 
 ##  Arquitectura
 ```
